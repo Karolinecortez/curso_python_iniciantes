@@ -1,0 +1,6 @@
+print("Hello World")
+print("Ola Alvaro")
+print("Tudo bem com voces ?")
+print("Qual o seu nome ?")
+print("Qual resultado de 14 + 34")
+print("Conte uma piada")
